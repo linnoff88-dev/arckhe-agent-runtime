@@ -2,13 +2,13 @@
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-[![ARCKHÉ Agent Runtime](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-arckhe-agent-runtime/arckhe-/guia/es/)
+[![ARCKHÉ Agent Runtime](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-arckhe-agent-runtime/arckhe-arckhe-agent-runtime/arckhe-/guia/es/)
 
 Kit copiable para que tus agentes de IA (Claude Code y Codex) **descubran, conecten y usen** las herramientas que ya tienes, con reglas claras de lo que pueden hacer solos.
 
 No es una plataforma ni un servidor. Es una carpeta `runtime/` con 4 archivos de reglas, scripts de diagnóstico y verificación, puentes, una protección (guarda) y 7 recetas probadas. Funciona con tu **suscripción** de Claude Code y/o Codex: ninguna API de pago es requisito.
 
-**Guía:** https://linnoff88-dev.github.io/arckhe-arckhe-agent-runtime/arckhe-/guia/es/
+**Guía:** https://linnoff88-dev.github.io/arckhe-arckhe-agent-runtime/arckhe-arckhe-agent-runtime/arckhe-/guia/es/
 
 ## En 10 minutos
 
