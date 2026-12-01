@@ -59,4 +59,4 @@ Antes de dizer "impossível", o agente sobe a escada das vias de integração �
 - Node 18+ · Claude Code e/ou Codex CLI logados pela assinatura
 - Linux ou Mac. Windows: use WSL.
 
-Licença MIT · Parte do ecossistema [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-inema-agent-runtime)
+Licença MIT · Parte do ecossistema [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-inema-agent-runtime/guia/index.html)
