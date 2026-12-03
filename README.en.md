@@ -13,7 +13,7 @@ It is not a platform or a server. It is a `runtime/` folder with 4 rule files, d
 ## In 10 minutes
 
 ```bash
-git clone https://github.com/linnoff88-dev/ARCKHÉ-agent-runtime my-project
+git clone https://github.com/linnoff88-dev/arckhe-inema-agent-runtime my-project
 cd my-project
 node runtime/scripts/doctor.mjs        # what is installed and logged in
 ```
@@ -61,4 +61,4 @@ Before saying "impossible", the agent climbs the ladder of integration routes �
 - Node 18+ · Claude Code and/or Codex CLI logged in with your subscription
 - Linux or Mac. Windows: use WSL.
 
-MIT License · Part of the [ARCKHÉ AI](https://ARCKHÉ AI) ecosystem
+MIT License · Part of the [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-ai/) ecosystem

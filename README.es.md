@@ -13,7 +13,7 @@ No es una plataforma ni un servidor. Es una carpeta `runtime/` con 4 archivos de
 ## En 10 minutos
 
 ```bash
-git clone https://github.com/linnoff88-dev/ARCKHÉ-agent-runtime mi-proyecto
+git clone https://github.com/linnoff88-dev/arckhe-inema-agent-runtime mi-proyecto
 cd mi-proyecto
 node runtime/scripts/doctor.mjs        # qué está instalado y con sesión iniciada
 ```
@@ -61,4 +61,4 @@ Antes de decir "imposible", el agente sube la escalera de vías de integración 
 - Node 18+ · Claude Code y/o Codex CLI con sesión iniciada por suscripción
 - Linux o Mac. Windows: usa WSL.
 
-Licencia MIT · Parte del ecosistema [ARCKHÉ AI](https://ARCKHÉ AI)
+Licencia MIT · Parte del ecosistema [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-ai/)
