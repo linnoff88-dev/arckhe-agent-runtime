@@ -2,18 +2,18 @@
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-[![ARCKHÉ Agent Runtime](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-arckhe-agent-runtime/arckhe-arckhe-agent-runtime/arckhe-/guia/en/)
+[![ARCKHÉ Agent Runtime](https://linnoff88-dev.github.io/arckhe-agent-runtime/guia/)](https://linnoff88-dev.github.io/arckhe-agent-runtime/)
 
 A copyable kit that lets your AI agents (Claude Code and Codex) **discover, connect to and use** the tools you already have, with clear rules about what they may do on their own.
 
 It is not a platform or a server. It is a `runtime/` folder with 4 rule files, diagnostic and verification scripts, bridges, a guard and 7 tested recipes. It runs on your **subscription** to Claude Code and/or Codex: no paid API is required.
 
-**Guide:** https://linnoff88-dev.github.io/arckhe-arckhe-agent-runtime/arckhe-arckhe-agent-runtime/arckhe-/guia/en/
+**Guide:** https://linnoff88-dev.github.io/arckhe-agent-runtime/
 
 ## In 10 minutes
 
 ```bash
-git clone https://github.com/linnoff88-dev/arckhe-inema-agent-runtime my-project
+git clone https://github.com/linnoff88-dev/arckhe-agent-runtime my-project
 cd my-project
 node runtime/scripts/doctor.mjs        # what is installed and logged in
 ```

@@ -6,9 +6,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>ARCKHÉ Agent Runtime — your agents using the tools you already have</title>
 <meta name="description" content="A copyable kit for Claude Code and Codex to discover, connect to, and use your tools with a permissions policy. Works with your subscription, no paid API.">
-<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-arckhe-agent-runtime/arckhe-arckhe-agent-runtime/arckhe-/guia/">
-<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-arckhe-agent-runtime/arckhe-arckhe-agent-runtime/arckhe-/guia/en/">
-<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-arckhe-agent-runtime/arckhe-arckhe-agent-runtime/arckhe-/guia/es/">
+<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-agent-runtime/">
+<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-agent-runtime/en/">
+<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-agent-runtime/es/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
@@ -128,7 +128,7 @@
     <a class="sec" href="#roadmap">Roadmap</a>
     <span class="lang"><a href="../">PT</a><a class="on" href="./">EN</a><a href="../es/">ES</a></span>
     <button class="tgl" id="themeToggle" aria-label="Toggle theme" title="Toggle theme">🌙</button>
-    <a class="btn" href="https://github.com/linnoff88-dev/arckhe-inema-agent-runtime" target="_blank" rel="noopener">GitHub</a>
+    <a class="btn" href="https://github.com/linnoff88-dev/arckhe-agent-runtime" target="_blank" rel="noopener">GitHub</a>
   </div>
 </div></nav>
 
@@ -141,10 +141,10 @@
       <p class="lead">A <code>runtime/</code> folder that teaches Claude Code and Codex to discover, connect to, and use your systems, with clear rules on what they can do on their own. No server, no paid API.</p>
       <div class="cta">
         <a class="btn" href="#guia">Start the guide</a>
-        <a class="btn ghost" href="https://github.com/linnoff88-dev/arckhe-inema-agent-runtime" target="_blank" rel="noopener">View on GitHub</a>
+        <a class="btn ghost" href="https://github.com/linnoff88-dev/arckhe-agent-runtime" target="_blank" rel="noopener">View on GitHub</a>
       </div>
     </div>
-    <figure><img src="../assets/../capa/capa.png" alt="ARCKHÉ Agent Runtime banner: agents using your tools through your subscription and with a permissions policy"></figure>
+    <figure><img src="https://linnoff88-dev.github.io/arckhe-agent-runtime/guia/" alt="ARCKHÉ Agent Runtime banner: agents using your tools through your subscription and with a permissions policy"></figure>
   </div>
 </header>
 
@@ -152,7 +152,7 @@
   <span class="chip">What it is</span>
   <h2>A kit, not a platform</h2>
   <p class="sub">Four policy files, diagnostic and verification scripts, bridges, a guard, and 7 tested recipes. Copy them into your project and your agents will follow the same rules. The files inside <code>runtime/</code> are written in Portuguese; your agent reads them and answers in your language.</p>
-  <figure style="margin:0 0 26px;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img src="../assets/../capa/capa.png" alt="The kit's building blocks: access ladder, capabilities, policy, routing, MCP bridge, and recipes" loading="lazy" style="width:100%;display:block"></figure>
+  <figure style="margin:0 0 26px;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img src="https://linnoff88-dev.github.io/arckhe-agent-runtime/guia/" alt="The kit's building blocks: access ladder, capabilities, policy, routing, MCP bridge, and recipes" loading="lazy" style="width:100%;display:block"></figure>
   <div class="grid g3">
     <div class="card"><h3>🪜 Access ladder</h3><p>Before saying "impossible," the agent climbs the ladder API → MCP → CLI → SDK → computer use → local bridge and uses the most stable available path.</p></div>
     <div class="card"><h3>🛡️ Permissions policy</h3><p>Reading is unrestricted; it changes files and tells you; sending requires asking first; spending money or deleting data is prepared only. <code>.claude/settings.json</code> already blocks <code>rm -rf</code>.</p></div>
@@ -226,7 +226,7 @@
   <div class="step"><div class="b">1</div><div>
     <h3>Copy the kit and run the diagnostic</h3>
     <p>Shows what is installed and logged in: Node, Claude Code, Codex, and Ollama.</p>
-<pre><span class="k">git clone</span> <span class="s">https://github.com/linnoff88-dev/arckhe-inema-agent-runtime</span> meu-projeto
+<pre><span class="k">git clone</span> <span class="s">https://github.com/linnoff88-dev/arckhe-agent-runtime</span> meu-projeto
 <span class="k">cd</span> meu-projeto
 <span class="k">node</span> runtime/scripts/doctor.mjs   <span class="c"># proof: PRONTO at the end</span></pre>
   </div></div>
@@ -334,7 +334,7 @@ data,cliente,produto,quantidade,valor_unitario
   <div class="wrap">
     <div class="pill">Node 18+</div><div class="pill">Claude Code</div><div class="pill">Codex CLI</div><div class="pill">MCP</div>
     <p style="margin-top:18px">ARCKHÉ Agent Runtime 0.3.0 · MIT license ·
-      <a href="https://github.com/linnoff88-dev/arckhe-inema-agent-runtime">linnoff88-dev/arckhe-inema-agent-runtime</a> ·
+      <a href="https://github.com/linnoff88-dev/arckhe-agent-runtime">linnoff88-dev/arckhe-agent-runtime</a> ·
       <a href="https://linnoff88-dev.github.io/arckhe-ai/">ARCKHÉ AI</a></p>
   </div>
 </footer>
