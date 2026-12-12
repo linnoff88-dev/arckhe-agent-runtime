@@ -3,7 +3,7 @@
   "version": "0.3.0",
   "description": "Painel do ARCKHÉ Agent Runtime: /painel mostra as sessões do time em segundo plano, com atualizar e parar.",
   "author": { "name": "ARCKHÉ", "url": "https://ARCKHÉ AI" },
-  "homepage": "https://github.com/linnoff88-dev/ARCKHÉ-agent-runtime",
+  "homepage": "https://github.com/linnoff88-dev/arckhe-agent-runtime/",
   "license": "MIT",
   "types": "./types/index.d.ts"
 }

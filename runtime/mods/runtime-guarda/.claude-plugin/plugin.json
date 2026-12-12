@@ -3,6 +3,6 @@
   "version": "0.3.0",
   "description": "Guarda do ARCKHÉ Agent Runtime: avisa antes de editar arquivo que outra sessão mexeu e mostra o que um comando vai apagar antes de apagar.",
   "author": { "name": "ARCKHÉ", "url": "https://ARCKHÉ AI" },
-  "homepage": "https://github.com/linnoff88-dev/ARCKHÉ-agent-runtime",
+  "homepage": "https://github.com/linnoff88-dev/arckhe-agent-runtime/",
   "license": "MIT"
 }
