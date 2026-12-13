@@ -1,19 +1,19 @@
-# INEMA Agent Runtime
+# ARCKHÉ AI Agent Runtime
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-[![INEMA Agent Runtime](guia/assets/banner.jpg)](https://inematds.github.io/inema-agent-runtime/guia/)
+[![ARCKHÉ AI Agent Runtime](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-agent-runtime/guia/)
 
 Kit copiável para fazer seus agentes de IA (Claude Code e Codex) **descobrirem, conectarem e usarem** as ferramentas que você já tem, com regras claras do que podem fazer sozinhos.
 
 Não é plataforma nem servidor. É uma pasta `runtime/` com 4 arquivos de regras, scripts de diagnóstico e verificação, pontes, uma guarda e 7 receitas testadas. Funciona pela **assinatura** do Claude Code e/ou do Codex: nenhuma API paga é pré-requisito.
 
-**Guia:** https://inematds.github.io/inema-agent-runtime/guia/
+**Guia:** https://linnoff88-dev.github.io/arckhe-agent-runtime/guia/
 
 ## Em 10 minutos
 
 ```bash
-git clone https://github.com/inematds/inema-agent-runtime meu-projeto
+git clone https://github.com/linnoff88-dev/arckhe-agent-runtime meu-projeto
 cd meu-projeto
 node runtime/scripts/doctor.mjs        # o que está instalado e logado
 ```
@@ -59,4 +59,4 @@ Antes de dizer "impossível", o agente sobe a escada das vias de integração �
 - Node 18+ · Claude Code e/ou Codex CLI logados pela assinatura
 - Linux ou Mac. Windows: use WSL.
 
-Licença MIT · Parte do ecossistema [INEMA.CLUB](https://inema.club)
+Licença MIT · Parte do ecossistema [ARCKHÉ AI](https://arckhe)
